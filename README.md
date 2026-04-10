@@ -1,4 +1,4 @@
-# Hi, I'm Usman Zeb 👋
+# Hi, I'm Usman 👋
 
 ### Expert Software Engineer | Technical Lead | GIKI Alumnus
 I am a Software Engineer at **Jazz (PMCL)** specializing in AI-driven architectures and full-stack development. I lead technical teams to build high-scale solutions, from AI Assistants to nationwide operational portals.
